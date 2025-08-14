@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Post 14 – Swap Without Third Variable</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div><strong>My C++ Blog</strong></div>
+    <div>
+      <a href="index.html">Home</a>
+      <button class="toggle-btn" onclick="toggleDarkMode()">🌓 Toggle Mode</button>
+    </div>
+  </nav>
+  <div class="container">
+    <h1>Post 14: Swap Two Numbers Without a Third Variable</h1>
+    <pre>
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int a, b;
+    cout &lt;&lt; "Enter two numbers: ";
+    cin &gt;&gt; a &gt;&gt; b;
+
+    a = a + b;
+    b = a - b;
+    a = a - b;
+
+    cout &lt;&lt; "After swapping: a = " &lt;&lt; a &lt;&lt; ", b = " &lt;&lt; b;
+    return 0;
+}
+    </pre>
+    <p><a href="index.html">← Back to Home</a></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

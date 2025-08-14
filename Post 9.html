@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Post 9 – Check Even or Odd</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div><strong>My C++ Blog</strong></div>
+    <div>
+      <a href="index.html">Home</a>
+      <button class="toggle-btn" onclick="toggleDarkMode()">🌓 Toggle Mode</button>
+    </div>
+  </nav>
+  <div class="container">
+    <h1>Post 9: Check Even or Odd</h1>
+    <pre>
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int num;
+    cout &lt;&lt; "Enter an integer: ";
+    cin &gt;&gt; num;
+
+    if (num % 2 == 0)
+        cout &lt;&lt; num &lt;&lt; " is even.";
+    else
+        cout &lt;&lt; num &lt;&lt; " is odd.";
+
+    return 0;
+}
+    </pre>
+    <p><a href="index.html">← Back to Home</a></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

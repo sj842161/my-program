@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Post 10 – Reverse a Number</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div><strong>My C++ Blog</strong></div>
+    <div>
+      <a href="index.html">Home</a>
+      <button class="toggle-btn" onclick="toggleDarkMode()">🌓 Toggle Mode</button>
+    </div>
+  </nav>
+  <div class="container">
+    <h1>Post 10: Reverse a Number</h1>
+    <pre>
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int num, reversedNum = 0, remainder;
+    cout &lt;&lt; "Enter an integer: ";
+    cin &gt;&gt; num;
+
+    while (num != 0) {
+        remainder = num % 10;
+        reversedNum = reversedNum * 10 + remainder;
+        num /= 10;
+    }
+
+    cout &lt;&lt; "Reversed Number: " &lt;&lt; reversedNum;
+    return 0;
+}
+    </pre>
+    <p><a href="index.html">← Back to Home</a></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

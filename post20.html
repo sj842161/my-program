@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Post 20 – Area of Circle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div><strong>My C++ Blog</strong></div>
+    <div>
+      <a href="index.html">Home</a>
+      <button class="toggle-btn" onclick="toggleDarkMode()">🌓 Toggle Mode</button>
+    </div>
+  </nav>
+  <div class="container">
+    <h1>Post 20: Calculate Area of a Circle</h1>
+    <pre>
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    const double PI = 3.14159;
+    double radius;
+    cout &lt;&lt; "Enter radius: ";
+    cin &gt;&gt; radius;
+
+    double area = PI * radius * radius;
+    cout &lt;&lt; "Area = " &lt;&lt; area;
+    return 0;
+}
+    </pre>
+    <p><a href="index.html">← Back to Home</a></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
